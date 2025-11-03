@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogHyper – Soluções em Tecnologia</title>
+  <link rel="stylesheet" href="tela2.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo LogHyper">
+    </div>
+    <h1>BEM-VINDO À LOGHYPER - SOLUÇÕES EM TECNOLOGIA PARA TODOS!</h1>
+    <button id="menu-btn" class="menu-btn">MENU</button>
+
+    <!-- MENU -->
+    <div id="menu-opcoes" class="menu-opcoes">
+        <a href="telaTres.html">SLIDES</a>
+        <a href="telaDois.html">EVENTOS</a>
+        <a href="telaUm.html">DETALHES</a>
+        <a href="telaQuatro.html">CONTATOS</a>
+    </div>
+  </header>
+
+  <!-- TELA 2 (EVENTOS / SERVIÇOS) -->
+  <section id="tela2" class="slide">
+    <h2 class="titulo-tela2">NOSSOS SERVIÇOS E EVENTOS</h2>
+    <div class="servicos">
+      <div class="servico">
+        <img src="img/images.jpeg" alt="Montagem de Computadores">
+        <h3>🖥️ MONTAGEM DE COMPUTADORES</h3>
+        <p>Montamos PCs personalizados pra trabalho, jogos ou estudos, sob medida pra você.</p>
+        <p class="data">📅 Data e Local: 14 a 16 de dezembro — Campus Jacarezinho, IFPR.</p>
+      </div>
+      <div class="servico">
+        <img src="img/images (1).jpeg" alt="Formatação e Otimização">
+        <h3>🧰 FORMATAÇÃO E OTIMIZAÇÃO</h3>
+        <p>Deixe seu computador mais rápido e limpo — instalação de sistema e manutenção completa.</p>
+        <p class="data">📅 Data e Local: 14 a 16 de dezembro — Campus Jacarezinho, IFPR.</p>
+      </div>
+      <div class="servico">
+        <img src="img/download.jpeg" alt="Aulas de Informática">
+        <h3>📚 AULAS DE INFORMÁTICA</h3>
+        <p>Cursos rápidos e práticos para quem quer aprender o essencial de T.I.</p>
+        <p class="data">📅 Data e Local: 14 a 16 de dezembro — Campus Jacarezinho, IFPR.</p>
+      </div>
+      <div class="servico">
+        <img src="img/images (2).jpeg" alt="Consultoria Técnica">
+        <h3>🔧 CONSULTORIA TÉCNICA</h3>
+        <p>Avaliamos e indicamos as melhores soluções tecnológicas pra sua necessidade.</p>
+        <p class="data">📅 Data e Local: 14 a 16 de dezembro — Campus Jacarezinho, IFPR.</p>
+      </div>
+    </div>
+  </section>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <span>JOÃO VITOR DE MEDEIROS</span>
+        <span>FUNDAMENTOS DE DESENVOLVIMENTO WEB</span>
+        <img src="img/assis-horizontal-1.png" alt="Consultoria Técnica">
+        <span>2025</span>
+        <a href="https://github.com/Medeirosjv99" target="_blank">https://github.com/Medeirosjv99</a>
+      </footer>
+    
+      <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu-opcoes');
+    
+        btn.addEventListener('click', () => {
+          menu.classList.toggle('ativo');
+        });
+    
+        menu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => menu.classList.remove('ativo'));
+        });
+      </script>
+    
+    </body>
+    </html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogHyper – Soluções em Tecnologia</title>
+  <link rel="stylesheet" href="tela4.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo LogHyper">
+    </div>
+    <h1>BEM-VINDO À LOGHYPER - SOLUÇÕES EM TECNOLOGIA PARA TODOS!</h1>
+    <button id="menu-btn" class="menu-btn">MENU</button>
+
+    <!-- MENU -->
+    <div id="menu-opcoes" class="menu-opcoes">
+        <a href="telaTres.html">SLIDES</a>
+        <a href="telaDois.html">EVENTOS</a>
+        <a href="telaUm.html">DETALHES</a>
+        <a href="telaQuatro.html">CONTATOS</a>
+    </div>
+  </header>
+
+  <!-- TELA 4 (CONTATOS) -->
+  <section id="tela4" class="slide">
+    <div class="contatos">
+      <div class="coluna-esquerda">
+        <ul>
+          <img src="img/972105c5a775f38cf33d3924aea053f1-removebg-preview.png" alt="User">
+          <li>medeirosjv.99@gmail.com</li>
+          <img src="img/pngtree-telephone-glyph-icon-vector-png-image_5199512-removebg-preview.png" alt="Telefone">
+          <li>43 98877-6655</li>
+          <img src="img/pngtree-vector-location-icon-png-image_317888-removebg-preview.png" alt="Endereço">
+          <li>Rua: Um de Dezembro</li>
+          <img src="img/pngtree-vector-web-icon-png-image_320925-removebg-preview.png" alt="Site">
+          <li><a href="http://www.loghyper.com" target="_blank">www.loghyper.com</a></li>
+        </ul>
+      </div>
+
+      <div class="coluna-direita">
+        <h3>FICOU COM DÚVIDA OU QUER PEDIR UM ORÇAMENTO?</h3>
+        <p><strong>CHAMA A GENTE!</strong></p>
+        <p>AQUI NA LOGHYPER, TECNOLOGIA É PAPO SÉRIO —<br>MAS O ATENDIMENTO É DE BOA!</p>
+      </div>
+    </div>
+  </section>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <span>JOÃO VITOR DE MEDEIROS</span>
+        <span>FUNDAMENTOS DE DESENVOLVIMENTO WEB</span>
+        <img src="img/assis-horizontal-1.png" alt="Consultoria Técnica">
+        <span>2025</span>
+        <a href="https://github.com/Medeirosjv99" target="_blank">https://github.com/Medeirosjv99</a>
+      </footer>
+    
+      <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu-opcoes');
+    
+        btn.addEventListener('click', () => {
+          menu.classList.toggle('ativo');
+        });
+    
+        menu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => menu.classList.remove('ativo'));
+        });
+      </script>
+    
+    </body>
+    </html>

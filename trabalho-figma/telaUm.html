@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogHyper – Soluções em Tecnologia</title>
+  <link rel="stylesheet" href="tela1.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo LogHyper">
+    </div>
+    <h1>BEM-VINDO À LOGHYPER - SOLUÇÕES EM TECNOLOGIA PARA TODOS!</h1>
+    <button id="menu-btn" class="menu-btn">MENU</button>
+
+    <!-- MENU -->
+    <div id="menu-opcoes" class="menu-opcoes">
+      <a href="telaTres.html">SLIDES</a>
+      <a href="telaDois.html">EVENTOS</a>
+      <a href="telaUm.html">DETALHES</a>
+      <a href="telaQuatro.html">CONTATOS</a>
+    </div>
+  </header>
+
+  <!-- TELA 1 -->
+  <section id="tela1" class="slide">
+    <div class="conteudo-tela1">
+      <div class="imagem">
+        <img src="img/pc-setup.jpg" alt="Computador montado">
+      </div>
+      <div class="lista">
+        <ul>
+          <li><strong>MONTAGEM DE COMPUTADORES</strong></li>
+          <li><strong>FORMATAR E OTIMIZAR</strong></li>
+          <li><strong>AULAS DE INFORMÁTICA</strong></li>
+          <li><strong>CONSULTORIA TÉCNICA</strong></li>
+        </ul>
+      </div>
+    </div>
+    <p class="descricao">
+      <strong>OFERECEMOS SERVIÇOS DE MANUTENÇÃO, MONTAGEM DE PCs, CONSULTORIA E CURSOS RÁPIDOS DE INFORMÁTICA.</strong>
+    </p>
+  </section>
+
+
+  
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <span>JOÃO VITOR DE MEDEIROS</span>
+    <span>FUNDAMENTOS DE DESENVOLVIMENTO WEB</span>
+    <img src="img/assis-horizontal-1.png" alt="Consultoria Técnica">
+    <span>2025</span>
+    <a href="https://github.com/Medeirosjv99" target="_blank">https://github.com/Medeirosjv99</a>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu-opcoes');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('ativo');
+    });
+
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => menu.classList.remove('ativo'));
+    });
+  </script>
+
+</body>
+</html>
